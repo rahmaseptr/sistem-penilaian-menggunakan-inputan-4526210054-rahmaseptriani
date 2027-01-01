@@ -1,0 +1,5 @@
+1. rio   Nilai = 85   Grade = A
+2. amir   Nilai = 81   Grade = A
+3. ari   Nilai = 81   Grade = A
+4. bela   Nilai = 79   Grade = B
+5. siti   Nilai = 76   Grade = B
